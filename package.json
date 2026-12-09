@@ -32,6 +32,9 @@
     "@capacitor/splash-screen": "^9.0.2"
   },
   "overrides": {
+    "@capacitor/cli": {
+      "tar": "^8.0.2"
+    },
     "uuid": "^11.1.0"
   }
 }
