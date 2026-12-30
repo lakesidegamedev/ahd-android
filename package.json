@@ -21,7 +21,7 @@
   "author": "A House Divided",
   "license": "MIT",
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@capacitor/android": "^8.6.2",
