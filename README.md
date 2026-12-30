@@ -421,3 +421,8 @@ cd android && ./gradlew bundleRelease
 Output:
 - APK: `android/app/build/outputs/apk/release/app-release.apk`
 - AAB: `android/app/build/outputs/bundle/release/app-release.aab`
+
+## License
+
+This wrapper is under the [MIT license](LICENSE). The game it opens is a separate project with its own
+[license](https://github.com/lakesidegamedev/AHDGame/blob/development/LICENSE.md).
